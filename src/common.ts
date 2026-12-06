@@ -150,6 +150,7 @@ export const aliases: Record<string, string[]> = {
   'Floette': ['Floetteblue','Floetteorange','Floettewhite','Floetteyellow','Floette-Blue','Floette-Orange','Floette-White','Floette-Yellow'],
   'Florges': ['Florgesblue','Florgesorange','Florgeswhite','Florgesyellow','Florges-Blue','Florges-Orange','Florges-White','Florges-Yellow'],
   'Furfrou': ['Furfroudandy','Furfroudebutante','Furfroudiamond','Furfrouheart','Furfroukabuki','Furfroulareine','Furfroumatron','Furfroupharaoh','Furfroustar','Furfrou-Dandy','Furfrou-Debutante','Furfrou-Diamond','Furfrou-Heart','Furfrou-Kabuki','Furfrou-La Reine','Furfrou-Lareine','Furfrou-Matron','Furfrou-Pharaoh','Furfrou-Star'],
+  'Xerneas': ['Xerneas-Neutral','Xerneasneutral'],
   'Ditto': ['Dtto'],
   'Magearna': ['Magearnaoriginal','Magearna-Original'],
   'Magearna-Mega': ['Magearnaoriginalmega','Magearna-Original-Mega'],
@@ -232,6 +233,13 @@ export const nonSinglesFormats: Set<string> = new Set([
   'gen9vgc2026regibo3',
   'gen9championsvgc2026regma',
   'gen9championsvgc2026regmabo3',
+  'gen9championsdoublesou',
+  'gen9championsvgc2026regmd',
+  'gen9championsvgc2026regmdbo3',
+  'gen9championsrandomdoublesbattle',
+  'gen9championsvgc2026regmc',
+  'gen9championsvgc2026regmcbo3',
+  'gen6vgc2016',
 ]);
 
 export const non6v6Formats: Set<string> = new Set([
@@ -249,4 +257,10 @@ export const non6v6Formats: Set<string> = new Set([
   'gen9championsbssregma',
   'gen9championsvgc2026regma',
   'gen9championsvgc2026regmabo3',
+  'gen9championsvgc2026regmd',
+  'gen9championsvgc2026regmdbo3',
+  'gen9championsbssregmd',
+  'gen9championsvgc2026regmc',
+  'gen9championsvgc2026regmcbo3',
+  'gen6vgc2016',
 ]);

@@ -146,7 +146,7 @@ const megaTable: [[string, string], string][] = [
   [['glimmora',         'glimmoranite'],  'adaptability'],
   [['golisopod',        'golisopite'],    'toughclaws'],
   [['golurk',           'golurkite'],     'unseenfist'],
-  [['heatran',          'heatranite'],    'noability'],
+  [['heatran',          'heatranite'],    'watercompaction'],
   [['lucario',          'lucarionitez'],  'auraguard'],
   [['magearna',         'magearnite'],    'noability'],
   [['magearnaoriginal', 'magearnite'],    'noability'],
@@ -156,9 +156,9 @@ const megaTable: [[string, string], string][] = [
   [['raichu',           'raichunitey'],   'noguard'],
   [['scovillain',       'scovillainite'], 'spicyspray'],
   [['staraptor',        'staraptite'],    'contrary'],
-  [['tatsugiri',        'tatsugirinite'], 'noability'],
-  [['tatsugiridroopy',  'tatsugirinite'], 'noability'],
-  [['tatsugiristretchy','tatsugirinite'], 'noability'],
+  [['tatsugiri',        'tatsugirinite'], 'specialorder'],
+  [['tatsugiridroopy',  'tatsugirinite'], 'specialorder'],
+  [['tatsugiristretchy','tatsugirinite'], 'specialorder'],
   [['zeraora',          'zeraorite'],     'noability'],
 ];
 
